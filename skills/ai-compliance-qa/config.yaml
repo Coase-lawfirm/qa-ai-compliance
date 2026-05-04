@@ -1,0 +1,16 @@
+sla_hours: 24
+contact:
+  method: "wechat"
+  wechat_id: "18819454680"
+  display_name: "陈焕律师"
+  note_template: "场景 + 困扰 + 时间紧迫度"
+brand:
+  intro_path: "skills/ai-compliance-qa/brand/intro.md"
+  qr_path: "skills/ai-compliance-qa/brand/qr.png"   # 可选：公众号关注 QR（非升级路径）
+  show_in:
+    - opening
+    - escalation
+    # 正文不放（符合 brand_placement=A）
+retrieval:
+  top_k: 8
+  min_confidence_for_direct_answer: "medium"

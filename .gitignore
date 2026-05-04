@@ -1,0 +1,21 @@
+# --- 内部 / 敏感工作文档（不进开源仓库） ---
+基础.md
+URL2.md
+url.md
+qa_cards_all.md
+extract_wechat_article.py
+照片物料/
+
+# --- 本地开发与 IDE 工具产物 ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/
+.cursor/
+
+# --- 运行时产物（如有）---
+*.log
+*.tmp
